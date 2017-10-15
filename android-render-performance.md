@@ -22,3 +22,15 @@
 #### 2. how to solve GPU problems
 * use 'ClipRect API on Canvas' to prevent overdraw
 * remove 'background layout on Xml' to prevent overdraw
+
+## images
+1. Diagram of render-thing.
+![](https://raw.githubusercontent.com/8aqtba9y/study-android/master/images-performance/01_01_render_diagram.png)
+
+2. Sample of ClipRect API
+![](https://raw.githubusercontent.com/8aqtba9y/study-android/master/images-performance/01_02_customview_using_cliprect.png)
+
+## references
+> Android App Performance Optimization | Udacity ; https://www.udacity.com/course/android-performance--ud825
+
+> Android Performance Patterns | Google ; https://www.youtube.com/watch?v=qk5F6Bxqhr4&list=PLWz5rJ2EKKc9CBxr3BVjPTPoDPLdPIFCE
